@@ -1,4 +1,4 @@
 # my code is amazing
 
 x <- 5
-y <- x^2
+y <- x^3
